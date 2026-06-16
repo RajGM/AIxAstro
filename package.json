@@ -1,0 +1,36 @@
+{
+  "name": "vlm-benchmark",
+  "version": "1.0.0",
+  "description": "VLM Benchmark with Resumability — Test OpenAI GPT-4o, Google Gemini, Anthropic Claude",
+  "main": "vlm-benchmark.js",
+  "scripts": {
+    "start": "node vlm-benchmark.js",
+    "analyze": "node analyze.js",
+    "clean": "rm -rf vlm_checkpoints sample_images vlm_benchmark_results.json"
+  },
+  "keywords": [
+    "vlm",
+    "benchmark",
+    "openai",
+    "google-gemini",
+    "anthropic-claude",
+    "vision",
+    "resumable",
+    "checkpoint"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "@google/generative-ai": "^0.3.1",
+    "axios": "^1.16.1",
+    "dotenv": "^16.6.1",
+    "h5wasm": "^0.10.1",
+    "openai": "^6.39.0",
+    "sharp": "^0.32.6"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=7.0.0"
+  }
+}

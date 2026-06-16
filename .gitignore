@@ -1,0 +1,24 @@
+# Ignore all zip files
+*.zip
+
+# Ignore folders named data
+data/
+
+# Ignore folders named output
+output/
+
+# Ignore folders named logs
+logs/
+
+# Ignore Python cache
+__pycache__/
+
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore all directories
+*/
+
+# Ignore HDF5 model files
+*.h5
