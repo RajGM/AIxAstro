@@ -1,8 +1,28 @@
-# AIxAstro — Can AI See the Shape of Galaxies?
+# AstroVLM — Can AI See the Shape of Galaxies?
+
+## ⚠️ ARCHIVED (2026-07-07) — development moved to VLMism
+
+This repo is frozen as the exploratory VLM benchmark on Galaxy10 DECaLS.
+It served as the **capability calibration** step of the VLM-ISM project
+(supernova remnant detection in the LMC with open-weight VLMs). Go to:
+
+- **[VLMism](https://github.com/whyvav/VLMism)** (`../VLMism/`) — the single canonical code repo going forward. The
+  harness here is being ported to `src/vlmism/bench/` (port plan in its README).
+- **`../VLMism/docs/CALIBRATION.md`** — audited results from this repo's
+  experiments, the design rules derived from them, and the caveats/reruns
+  required before publication (incl. the class-matched few-shot leakage
+  acknowledged in §13 below, and the not-yet-committed Python code behind
+  the CLIP/LLaVA experiments in `../Experiments/`).
+- **`../VLMism/results/calibration_galaxy10.csv`** — canonical numbers ledger.
+- **`../VLMism/docs/STATUS.md`** — live project tracker.
+
+No new experiments should be added here; fixes and reruns happen in VLMism.
+
+---
+
 
 ## Benchmarking Vision Language Models on Galaxy Morphology Classification
 
----
 
 ## 1. What This Project Is About
 
@@ -224,7 +244,7 @@ Processing 1,000 images through an API takes time (often 30–60 minutes per exp
 ## 9. Repository Structure
 
 ```
-AIxAstro/
+AstroVLM/
 ├── README.md                           ← This document
 │
 ├── download_galaxy10.py                ← Dataset downloader (Python)
